@@ -1,0 +1,77 @@
+body{
+    background: linear-gradient(red, green);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.contenedor{
+    background: radial-gradient(#ffffff, #2ffdec, #ffffff);
+    width: 1400px;
+    height: 900px;
+    display: grid;
+    border-radius: 30px;
+    grid-gap: 10px;
+    grid-template-columns: 1fr 1fr 3fr;
+    grid-template-rows: 1fr 1fr 10fr 1fr;
+    grid-template-areas: "titulo titulo titulo"
+                         "menu menu menu"
+                         "foto1 foto2 carrusel"
+                         "pie pie pie";
+    padding: 5px;
+    margin: 5px;
+}
+.titulo{
+    background: linear-gradient(#ff0000, #ffa600, #ffff00);
+    grid-area: titulo;
+    border: solid black 5px;
+    border-radius: 20px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+.menu{
+    background: linear-gradient(#2f00ff, #0084ff, #00ccff);
+    grid-area: menu;
+    border: solid black 5px;
+}
+.foto1{
+    background: linear-gradient(#005f00, #05a012, #bbff00);
+    grid-area: foto1;
+    border: solid black 5px;
+    border-radius: 20px;
+    padding: 5px;
+}
+.foto2{
+    background: linear-gradient(#005f00, #05a012, #bbff00);
+    grid-area: foto2;
+    border: solid black 5px;
+    border-radius: 20px;
+    padding: 5px;
+}
+.carrusel{
+    background: linear-gradient(#ae00ff, #6c008d, #530068);
+    grid-area: carrusel;
+    border: solid black 5px;
+    border-radius: 20px;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.carruselimg{
+    width: 600px;
+    height: auto;
+}
+.pie{
+    background: linear-gradient(#fffb00, #ff6600, #ff0000);
+    grid-area: pie;
+    border: solid black 5px;
+    border-radius: 20px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+}
